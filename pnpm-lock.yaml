@@ -166,8 +166,8 @@ importers:
         specifier: 8.57.1
         version: 8.57.1
       eslint-plugin-jest-dom:
-        specifier: 5.12.1
-        version: 5.12.1(@testing-library/dom@10.4.2)(eslint@8.57.1)
+        specifier: 5.12.2
+        version: 5.12.2(@testing-library/dom@10.4.2)(eslint@8.57.1)
       eslint-plugin-notice:
         specifier: 0.9.10
         version: 0.9.10(eslint@8.57.1)
@@ -3738,8 +3738,8 @@ packages:
       '@testing-library/dom':
         optional: true
 
-  eslint-plugin-jest-dom@5.12.1:
-    resolution: {integrity: sha512-mAPLdt7pWGymCD/qHwlaw3o5GGMiAbuY36UKppKfz52PRq1w2gg3yH1XXJfJzgsZdX7AvoGicE4FUDCy/5xBFA==}
+  eslint-plugin-jest-dom@5.12.2:
+    resolution: {integrity: sha512-W0Fdq7kQ0JAj6zTzT+nNW60VPeznX20v3jRh+XhYlt+qJ1H4DEgEf+vHuqMExXFXqPKYfEg6AOH74VpP8FoeYQ==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0, npm: '>=6', yarn: '>=1'}
     peerDependencies:
       '@testing-library/dom': ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -11363,7 +11363,7 @@ snapshots:
     optionalDependencies:
       '@testing-library/dom': 10.4.2
 
-  eslint-plugin-jest-dom@5.12.1(@testing-library/dom@10.4.2)(eslint@8.57.1):
+  eslint-plugin-jest-dom@5.12.2(@testing-library/dom@10.4.2)(eslint@8.57.1):
     dependencies:
       eslint: 8.57.1
       requireindex: 1.2.0
